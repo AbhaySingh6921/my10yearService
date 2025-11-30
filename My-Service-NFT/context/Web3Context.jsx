@@ -139,7 +139,7 @@ export function Web3Provider({ children }) {
       if (!hash) return;
 
       try {
-        // console.log("⏳ Checking pending buy TX:", hash);
+       
         
         const receipt = await publicClient.waitForTransactionReceipt({ 
             hash, 
@@ -150,7 +150,7 @@ export function Web3Provider({ children }) {
           if (buyLock.current) return;
           buyLock.current = true;
 
-          console.log("✅ TX confirmed! Sending to backend...");
+         
           notify("🎉 Ticket Purchased Successfully!");
 
 
@@ -185,7 +185,7 @@ export function Web3Provider({ children }) {
         return { success: false };
       }
 
-      // console.log("🚀 Initiating Buy Ticket...");
+      
 
       const hash = await writeContractAsync({
         address: lotteryAddress,
@@ -194,7 +194,7 @@ export function Web3Provider({ children }) {
         args: [amount],
       });
 
-      // console.log("✅ Transaction Sent:", hash);
+      
 
       localStorage.setItem("pendingBuy", JSON.stringify({
         hash: hash,
@@ -273,7 +273,6 @@ const getLotteryInfo = async (wallet) => {
     }
 
     const data = res.data.data;
-    console.log("Lottery info fetched:", data);
 
     return {
       currentRoundId: data.currentRoundId,

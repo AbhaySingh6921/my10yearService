@@ -1,4 +1,4 @@
-// src/listeners/lotteryListener.js
+
 
 import { ethers } from "ethers";
 import Ticket from "../models/Ticket.js";
@@ -7,19 +7,6 @@ import Round from "../models/Round.js";
 import ServiceLotteryABI from "../abis/ServiceLottery.js";
 import ServiceNFTABI from "../abis/ServiceNFT.js";
  import { formatUnits } from "viem";
-
-
-
-
-// ------------------------------
-// PRINT ENV BEFORE ANYTHING ELSE
-// ------------------------------
-console.log("🔍 Loaded RPC_URL =", process.env.RPC_URL);
-console.log("🔍 Loaded LOTTERY_ADDRESS =", process.env.LOTTERY_ADDRESS);
-
-// --------------------------------
-// VALIDATION CHECK (IMPORTANT)
-// --------------------------------
 if (!process.env.LOTTERY_ADDRESS) {
   throw new Error("❌ LOTTERY_ADDRESS is missing in .env");
 }
@@ -27,9 +14,7 @@ if (!process.env.RPC_URL) {
   throw new Error("❌ RPC_URL is missing in .env");
 }
 
-// ------------------------------
-// CONNECT PROVIDER & CONTRACT
-// ------------------------------
+
 const provider = new ethers.JsonRpcProvider(process.env.RPC_URL);
 
 const contract = new ethers.Contract(
@@ -96,34 +81,6 @@ export const lotteryInfo = async (wallet) => {
 };
 
 
-
-
-// ------------------------------
-// EVENT 1: TICKETS PURCHASED
-// ------------------------------
-// contract.on("TicketsPurchased", async (roundId, buyer, amount) => {
-//   try {
-//     console.log("🎟 TicketsPurchased event received");
-
-//     await Ticket.create({
-//       name: "Unknown",
-//       email: "Unknown",
-//       walletAddress: buyer,
-//       amount: Number(amount),
-//       roundId: Number(roundId),
-//       timestamp: new Date()
-//     });
-
-//   } catch (error) {
-//     console.error("Error saving TicketsPurchased:", error);
-//   }
-// });
-
-// ------------------------------
-// EVENT 2: WINNER DRAWN
-// ------------------------------
-
-
 contract.on("WinnerDrawn", async (roundId, winnerAddress, tokenId) => {
   try {
     console.log("🏆 WinnerDrawn event received");
@@ -171,4 +128,4 @@ contract.on("NewRoundStarted", async (roundId) => {
   }
 });
 
-console.log("📡 Lottery Event Listener started...");
+

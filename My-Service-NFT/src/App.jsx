@@ -56,7 +56,7 @@ const fetchData = async () => {
 
 
   useEffect(() => {
-  console.log("🚀 App opened → Fetching lottery info...");
+
   fetchData();
 }, []);
 
@@ -64,7 +64,7 @@ const fetchData = async () => {
   useEffect(() => {
     if (isConnected) {
       const timer = setTimeout(() => {
-        console.log("📲 Wallet connected, refreshing data...");
+       
         fetchData();
       }, 500);
       return () => clearTimeout(timer);
@@ -142,7 +142,7 @@ const fetchData = async () => {
 
       <p className="subHeading">
        I’m selling 10 years of my lifetime as an NFT, offering access to 300+ services- personal, domestic, professional, farming,and even emergency health support.
-through an exclusive raffle lottery system.
+       through an exclusive raffle lottery system.
       </p>
 
       {/* HERO BUTTONS */}
@@ -240,15 +240,10 @@ through an exclusive raffle lottery system.
       {/* LOTTERY DETAILS */}
       <section className="lotteryDetails">
         <h2 className="mb-[12px]">Lottery Details</h2>
-
-        {/* <ProgressBar
-          current={lotteryData?.totalSold ?? dummy.totalSold}
-          total={lotteryData?.maxTickets ?? dummy.maxTickets}
-        /> */}
         <ProgressBar
-  current={lotteryData?.totalTicketsSold ?? dummy.totalSold}
-  total={lotteryData?.maxTickets ?? dummy.maxTickets}
-/>
+          current={lotteryData?.totalTicketsSold ?? dummy.totalSold}
+          total={lotteryData?.maxTickets ?? dummy.maxTickets}
+        />
 
         
 

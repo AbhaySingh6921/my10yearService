@@ -1,19 +1,9 @@
-
-
-"use client";
-
 import { useState, useEffect } from "react";
 import { useWeb3 } from "../../context/Web3Context";
-import { formatUnits } from "viem"; // Use viem for formatting (Wagmi standard)
-
 // RainbowKit + Wagmi
 import { useConnectModal } from "@rainbow-me/rainbowkit";
 import { useAccount, usePublicClient } from "wagmi";
 
-// Contract Config
-import { lotteryAddress, lotteryAbi } from "../../lib/ContractConfig";
-
-import axios from "axios";
 
 
 
@@ -52,7 +42,6 @@ export default function BuyTicketpop({ onClose }) {
 
 useEffect(() => {
   const loadInfo = async () => {
-    console.log("wallet",wagmiAddress)
     const wallet =
       wagmiAddress || "0x0000000000000000000000000000000000000000";
 
@@ -65,9 +54,6 @@ useEffect(() => {
     setMaxTickets(info.maxTickets);
     setTotalSold(info.totalTicketsSold);
     setUserTicketsBought(info.userTickets || 0);
-    // console.log("Lottery info loaded:", info);
-    // console.log("User tickets bought:", info.userTickets);
-    // console.log("User tickets bought:", info.ticketPrice);
 
   };
 
@@ -96,8 +82,7 @@ useEffect(() => {
 
     // Enable loading BEFORE approval
     setLoading(true);
-   
-    // notify(`⏳ Please Approve ${qty * TicketsPrice} USDC`);
+  
 
     const usdcNeeded = qty * TicketsPrice;
     const approval = await approveUSDC(usdcNeeded);

@@ -20,19 +20,6 @@ import {
 
 const queryClient = new QueryClient();
 
-    // const sepoliaWithRpc = {
-    //   ...sepolia,
-    //   rpcUrls: {
-    //     default: {
-    //       http: ["https://eth-sepolia.g.alchemy.com/v2/https://eth-sepolia.g.alchemy.com/v2/uPRzvfSgWOxMDJ6LJQGAO"], // ⭐ your fast RPC
-    //     },
-    //     public: {
-    //       http: ["https://eth-sepolia.g.alchemy.com/v2/https://eth-sepolia.g.alchemy.com/v2/uPRzvfSgWOxMDJ6LJQGAO"],
-    //     },
-    //   },
-    // };
-    //6dd15a3684137adf8eb5ed126f061236
-
 const config = getDefaultConfig({
   appName: "MyService NFT",
   projectId: "bf59cafc9ab6aee1a645b92a22cf252e",

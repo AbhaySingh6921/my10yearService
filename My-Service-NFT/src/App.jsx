@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { useWeb3 } from "../context/Web3Context";
-import { useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router-dom"; 
 
 // RainbowKit + Wagmi
 import { ConnectButton, useConnectModal } from "@rainbow-me/rainbowkit";
@@ -89,20 +89,20 @@ const fetchData = async () => {
     {
       imageUrl: "/serviceCards/Personal&Domestic.png",
       title: "Personal & Domestic",
-      subTitle: "Lorem ipsum dolor sit amet, consectetur aboris",
-      driveLink: "#",
+      subTitle: "",
+      driveLink: "https://drive.google.com/file/d/1oG9ZH5F7UVFaoiiQj8nmDu1jnUr0sVQQ/view",
     },
     {
       imageUrl: "/serviceCards/Professional&Web3Services.png",
       title: "Professional & Web3 Services",
-      subTitle: "Lorem ipsum dolor sit amet, consectetur aboris",
-      driveLink: "#",
+      subTitle: "",
+      driveLink: "https://drive.google.com/file/d/1Vh4RMhGO8AUMnGW5tZ4vpjkrE59qN-Gm/view",
     },
     {
       imageUrl: "/serviceCards/DR_AIDAN_WELLNECY.png",
-      title: "DR_AIDAN_WELLNECY",
-      subTitle: "Lorem ipsum dolor sit amet, consectetur aboris",
-      driveLink: "#",
+      title: "NFT Health Support",
+      subTitle: "",
+      driveLink: "https://drive.google.com/file/d/1cf0KOlctmu3w4BtydOaO9N1luy5xckK2/view",
     },
   ];
 
@@ -117,9 +117,9 @@ const fetchData = async () => {
       {/* TOP SECTION */}
       <div className="profileAndCountdown flex w-[86vw] justify-between">
         <ProfileCard
-          userImage={"/dummyProfile.png"}
-          userName={"Emerson Philips"}
-          portfolioLink="https://your-portfolio-link.com"
+          userImage={"/dummyProfile.jpg"}
+          userName={"Kishan Kumar Sahu"}
+          portfolioLink="https://drive.google.com/file/d/1-uquoaEr5oEUoJWhBmEbakW6NLOst5wt/view"
         />
 
         <div
@@ -136,14 +136,13 @@ const fetchData = async () => {
 
       {/* HERO CONTENT */}
       <h1>
-        <span>The World’s First NFT Backed </span> by 31,320 Hours of Real Human
+        <span>The world's first NFT Backed by 10years of real human time  </span> 
         Time
       </h1>
 
       <p className="subHeading">
-       ’m offering 10 years (31,320 hours) of my time as a single NFT, available through a raffle lottery.
-       Whoever wins the NFT gets exclusive access to 200+ services — personal, domestic, professional, farming, and even emergency health-support donations.
-       The NFT is fully transferable and can be resold anytime.
+       I’m selling 10 years of my lifetime as an NFT, offering access to 300+ services- personal, domestic, professional, farming,and even emergency health support.
+through an exclusive raffle lottery system.
       </p>
 
       {/* HERO BUTTONS */}
@@ -223,9 +222,9 @@ const fetchData = async () => {
       {/* MOBILE TOP */}
       <div className="profileAndCountdownMobile">
         <ProfileCard
-          userImage={"/dummyProfile.png"}
-          userName={"Emerson Philips"}
-          portfolioLink="https://your-portfolio-link.com"
+          userImage={"/dummyProfile.jpg"}
+          userName={"Kishan Kumar Sahu"}
+          portfolioLink="https://drive.google.com/file/d/1-uquoaEr5oEUoJWhBmEbakW6NLOst5wt/view"
         />
 
         <div className="text-sm font-medium text-transparent bg-clip-text"
@@ -283,15 +282,22 @@ const fetchData = async () => {
               documentName={"Master Service Agreement"}
               policyList={[
                 "Schedule Limits Apply",
-                "Non-Transferable",
+                "Transferable",
                 "Safety-First Policy",
               ]}
             />
-            <p className="mt-6 text-center text-white/70 text-sm tracking-wide">
+          <p className="mt-6 text-center text-white/70 text-sm tracking-wide">
               For questions, contact me on{" "}
-              <span className="text-blue-400">LinkedIn</span> or{" "}
-              <span className="text-green-400">WhatsApp</span>.
-            </p>
+            <a
+              href="https://www.linkedin.com/in/kishan-kumar-sahu-4b99b331b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-400 hover:underline"
+            >
+              LinkedIn
+            </a>
+          </p>
+
           </div>
         </div>
       </section>

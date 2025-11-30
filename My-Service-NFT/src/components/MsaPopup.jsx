@@ -46,16 +46,34 @@ const MsaPopup = ({ msa, onClose }) => {
         <pre className="bg-black/30 p-4 rounded-lg text-sm text-white whitespace-pre-wrap border border-white/10">
 {JSON.stringify(msa, null, 2)}
         </pre>
+        <div className="mt-5 flex items-center justify-between gap-3">
 
-        {/* Download Button */}
-        <button
-          onClick={downloadMsa}
-          className="mt-5 w-full py-3 rounded-lg text-white font-medium
-          bg-gradient-to-r from-[#15BFFD] to-[#9C37FD] 
-          hover:opacity-90 transition-all"
-        >
-          📥 Download Agreement (JSON)
-        </button>
+  {/* Download JSON Button */}
+  <button
+    onClick={downloadMsa}
+    className="flex-1 py-3 rounded-lg text-white font-semibold text-sm
+    bg-gradient-to-r from-[#15BFFD] to-[#9C37FD]
+    shadow-lg shadow-[#15BFFD]/30 hover:shadow-[#9C37FD]/40
+    hover:opacity-95 transition-all duration-200"
+  >
+    📥 Download Agreement (JSON)
+  </button>
+
+  {/* PDF Link Button */}
+  <a
+    href="https://drive.google.com/file/d/1gpNUFUvGrug3VaiEMzelYUa9eBdqnFM5/view"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="px-4 py-3 rounded-lg text-white text-sm font-medium
+    bg-gradient-to-r from-red-500 to-amber-500
+    hover:opacity-90 transition-all duration-200
+    shadow-md shadow-red-500/30 flex items-center gap-2 whitespace-nowrap"
+  >
+    📄 PDF
+  </a>
+
+</div>
+
 
       </div>
     </div>

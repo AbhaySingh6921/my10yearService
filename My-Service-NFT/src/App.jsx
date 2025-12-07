@@ -96,7 +96,7 @@ const fetchData = async () => {
       imageUrl: "/serviceCards/Professional&Web3Services.png",
       title: "Professional & Web3 Services",
       subTitle: "",
-      driveLink: "https://drive.google.com/file/d/1Vh4RMhGO8AUMnGW5tZ4vpjkrE59qN-Gm/view",
+      driveLink: "https://drive.google.com/file/d/1i0HtX18pwHhsfVazNj63H-TytEz3IQdc/view?usp=drivesdk",
     },
     {
       imageUrl: "/serviceCards/DR_AIDAN_WELLNECY.png",
@@ -119,7 +119,7 @@ const fetchData = async () => {
         <ProfileCard
           userImage={"/dummyProfile.jpg"}
           userName={"Kishan Kumar Sahu"}
-          portfolioLink="https://drive.google.com/file/d/1-uquoaEr5oEUoJWhBmEbakW6NLOst5wt/view"
+          portfolioLink="https://drive.google.com/file/d/1myNGa1AlF0nboJZLtLdzq59wt7ux1aDJ/view?usp=drivesdk"
         />
 
         <div
@@ -282,7 +282,7 @@ const fetchData = async () => {
               ]}
             />
           <p className="mt-6 text-center text-white/70 text-sm tracking-wide">
-              For questions, contact me on{" "}
+              For any queries, contact me on{" "}
             <a
               href="https://www.linkedin.com/in/kishan-kumar-sahu-4b99b331b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
               target="_blank"

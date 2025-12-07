@@ -1,15 +1,51 @@
 {
   "name": "10-Year Service NFT",
   "description": "This NFT certifies a 10-year service agreement. It becomes void if transferred by the original owner.",
-  "image": "https://ipfs.io/ipfs/QmXdn1wHx4YooQ4vxZ8ovKUkvrjvHRSGCTbmb94CzRJ7oY",
-  "attributes": [
-    {
-      "trait_type": "Agreement Duration",
-      "value": "10 Years"
+  "image": "https://ipfs.io/ipfs/bafybeib2pb4x4jhnxiokpxrqxhvnsjjwsa4cjwmbq4dweb4iu5yvb7ayiq",
+  "Aggrement_details": {
+    "agreement_title": "10-Year NFT Lifetime Service Agreement",
+    "parties": {
+      "service_provider": "Sahu Kishan Kumar",
+      "nft_holder": "Verified Owner of the \"My10Year Service NFT\""
     },
-    {
-      "trait_type": "Status",
-      "value": "Active"
-    }
-  ]
+    "term_and_validity": "Ten (10) full years from the date of activation by the NFT Holder",
+    "working_structure": {
+      "working_hours": "Ten (10) hours per day",
+      "working_days": "Monday through Friday",
+      "non_working_days": "Saturday and Sunday are designated as non-working days (OFF)",
+      "paid_leaves": "Entitled for medical issues, major festivals, and genuine emergencies"
+    },
+    "service_scope": "Access to 300+ services, including Personal & Domestic Services, Professional, Web3 & AI-based services, Gaming, Strategy & Development services, Mechanical/Industrial services, Farming & Agriculture services, and Health Support Services",
+    "global_service_availability": {
+      "service_area": "Services are available anywhere in the world",
+      "remote_services": "Remote services (e.g., Web3, Al, Strategy) are available globally without restrictions",
+      "international_travel_responsibility": "NFT Holder is MANDATED to provide, cover, and manage all necessary arrangements for international tasks requiring physical presence, including Travel expenses, Visa and documentation requirements, Accommodation, and Safety and security arrangements"
+    },
+    "service_limitation_and_safety_rules": [
+      "Tasks must be safe",
+      "Tasks must be legal",
+      "Tasks must be non-life risking"
+    ],
+    "farming_priority_rule": {
+      "simultaneous_services": "If the NFT Holder activates the Farming Labour Service, no other services will be active simultaneously",
+      "cancellation_notice": "Four (4) month notice is required to cancel the Farming Service"
+    },
+    "health_support_frequency": {
+      "blood_donation": "Up to 2 times per year",
+      "plasma_platelets": "Once per year, strictly reserved for genuine emergencies only",
+      "hair_donation": "Every 1-2 years. Voluntary / Non-guaranteed",
+      "bone_marrow": "Voluntary / Non-guaranteed",
+      "skin_donation": "Restricted / Non-guaranteed, restricted to small skin samples strictly for research",
+      "liver_donation": "Restricted / Non-guaranteed, voluntary and One-Time, considered only in life-threatening emergencies"
+    },
+    "transferability": {
+      "status": "The NFT is fully transferable",
+      "notification": "The NFT Holder must inform Sahu Kishan Kumar prior to executing any sale or transfer of the NFT ownership"
+    },
+    "termination_conditions": [
+      "The NFT Holder engages in abusive, threatening, or coercive behaviour, or attempts to force the Service Provider to perform unsafe or illegal work",
+      "Any legal terms or stipulations within this Agreement are violated by either party",
+      "Mutual written agreement between the Service Provider and the NFT Holder"
+    ]
+  }
 }
